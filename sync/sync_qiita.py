@@ -99,3 +99,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Trigger note: QIITA_TOKEN secret configured 2026-12-05; this push verifies the sync end to end.
